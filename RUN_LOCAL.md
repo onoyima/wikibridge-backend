@@ -57,6 +57,8 @@ VITE_API_BASE_URL=http://localhost:8000/api/v1
 VITE_DEV_PROXY_TARGET=http://localhost:8000
 ```
 
+
+
 ## Database
 - Run migrations: `cd backend && python -m alembic upgrade head`
 - Create new migration: `cd backend && python -m alembic revision --autogenerate -m "description"`
